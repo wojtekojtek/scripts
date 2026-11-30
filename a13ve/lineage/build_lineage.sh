@@ -12,6 +12,7 @@ rm -rf hardware/samsung
 rm -rf hardware/mediatek
 rm -rf device/mediatek/sepolicy_vndr
 rm -rf prebuilts/clang/host/linux-x86/clang-r383902
+rm -rf packages/apps/RevampedFMRadio
 
 # Clone trees
 echo "-> Cloning trees"
@@ -24,6 +25,7 @@ git clone https://github.com/LineageOS/android_hardware_samsung_nfc -b lineage-2
 git clone https://github.com/LineageOS/android_hardware_mediatek -b lineage-21 hardware/mediatek
 git clone https://github.com/LineageOS/android_device_mediatek_sepolicy_vndr -b lineage-21 device/mediatek/sepolicy_vndr
 git clone https://github.com/A325F/android_prebuilts_clang_host_linux-x86_clang-6443078 prebuilts/clang/host/linux-x86/clang-r383902
+git clone https://github.com/Mocaness/RevampedFMRadio packages/apps/RevampedFMRadio
 
 # Build
 echo "-> Build started!"
