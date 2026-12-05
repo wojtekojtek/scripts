@@ -16,16 +16,16 @@ rm -rf packages/apps/RevampedFMRadio
 
 # Clone trees
 echo "-> Cloning trees"
-git clone https://github.com/wojtekojtek/device_samsung_a13ve -b lineage-21-a13ve-1 device/samsung/a13ve
+git clone https://github.com/wojtekojtek/android_device_samsung_a13ve -b lineage-21.0 device/samsung/a13ve
 git clone https://github.com/wojtekojtek/device_samsung_a13ve-kernel device/samsung/a13ve-kernel
 git clone https://github.com/wojtekojtek/A137f kernel/samsung/a13ve
-git clone https://github.com/wojtekojtek/android_vendor_samsung_a13ve_1 -b a13ve_a32 vendor/samsung/a13ve
+git clone https://github.com/wojtekojtek/android_vendor_samsung_a13ve -b lineage-21.0 vendor/samsung/a13ve
 git clone https://github.com/LineageOS/android_hardware_samsung -b lineage-21 hardware/samsung
 git clone https://github.com/LineageOS/android_hardware_samsung_nfc -b lineage-21.0 hardware/samsung/nfc
 git clone https://github.com/LineageOS/android_hardware_mediatek -b lineage-21 hardware/mediatek
 git clone https://github.com/LineageOS/android_device_mediatek_sepolicy_vndr -b lineage-21 device/mediatek/sepolicy_vndr
 git clone https://github.com/A325F/android_prebuilts_clang_host_linux-x86_clang-6443078 prebuilts/clang/host/linux-x86/clang-r383902
-git clone https://github.com/Mocaness/RevampedFMRadio packages/apps/RevampedFMRadio
+git clone https://github.com/Mocaness/RevampedFMRadio -b mtk packages/apps/RevampedFMRadio
 
 # Build
 echo "-> Build started!"
