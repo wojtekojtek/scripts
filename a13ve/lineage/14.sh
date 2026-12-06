@@ -19,7 +19,7 @@ echo "-> Cloning trees"
 git clone https://github.com/wojtekojtek/android_device_samsung_a13ve -b lineage-21.0 device/samsung/a13ve
 git clone https://github.com/wojtekojtek/device_samsung_a13ve-kernel device/samsung/a13ve-kernel
 git clone https://github.com/wojtekojtek/A137f kernel/samsung/a13ve
-git clone https://github.com/wojtekojtek/android_vendor_samsung_a13ve -b lineage-21.0 vendor/samsung/a13ve
+git clone https://github.com/wojtekojtek/proprietary_vendor_samsung_a13ve -b lineage-21.0 vendor/samsung/a13ve
 git clone https://github.com/LineageOS/android_hardware_samsung -b lineage-21 hardware/samsung
 git clone https://github.com/LineageOS/android_hardware_samsung_nfc -b lineage-21.0 hardware/samsung/nfc
 git clone https://github.com/LineageOS/android_hardware_mediatek -b lineage-21 hardware/mediatek
